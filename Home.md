@@ -2,4 +2,4 @@
 
 ***
 
-Week 6: [Just press](https://github.com/djemo75/Homeworks)
+Week 6: [Just press](https://github.com/djemo75/Homeworks/tree/master/STD1a-DjemSuleyman-1701681021-H6)
