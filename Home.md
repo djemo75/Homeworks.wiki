@@ -2,4 +2,4 @@
 
 ***
 
-Week 6: [Homework 6](https://github.com/djemo75/Homeworks)
+Week 6: [Just press](https://github.com/djemo75/Homeworks)
